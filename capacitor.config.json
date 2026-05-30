@@ -1,0 +1,21 @@
+{
+  "appId": "com.yourcompany.congkak",
+  "appName": "Congkak Warisan",
+  "webDir": "dist",
+  "backgroundColor": "#050308",
+  "android": {
+    "backgroundColor": "#050308"
+  },
+  "ios": {
+    "backgroundColor": "#050308",
+    "contentInset": "always"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#050308",
+      "showSpinner": false,
+      "androidScaleType": "CENTER_CROP"
+    }
+  }
+}

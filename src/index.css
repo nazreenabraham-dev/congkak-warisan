@@ -1,0 +1,24 @@
+:root { color-scheme: dark; }
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; padding: 0; height: 100%; background: #050308; }
+
+#root { min-height: 100%; }
+
+body {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+  /* keep content clear of notches / rounded corners */
+  padding:
+    env(safe-area-inset-top)
+    env(safe-area-inset-right)
+    env(safe-area-inset-bottom)
+    env(safe-area-inset-left);
+}
+
+/* Buttons should feel native, not show a text caret */
+button { -webkit-user-select: none; user-select: none; }
